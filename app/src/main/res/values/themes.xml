@@ -79,53 +79,5 @@
     <style name="Widget.Kniga.Button.Secondary" parent="Widget.Kniga.Button">
         <item name="backgroundTint">@color/card</item>
         <item name="android:textColor">@color/ink</item>
-        <item name="android:windowActivityTransitions">true</item>
-        <item name="bottomSheetDialogTheme">@style/Kniga.BottomSheet</item>
-    </style>
-
-    <!-- Крупный «плакатный» шрифт для цифр и заголовков -->
-    <style name="Disp">
-        <item name="android:fontFamily">sans-serif-black</item>
-        <item name="android:letterSpacing">-0.04</item>
-        <item name="android:includeFontPadding">false</item>
-        <item name="android:textColor">@color/ink</item>
-    </style>
-    <style name="H1" parent="Disp"><item name="android:textSize">30sp</item></style>
-    <style name="H3" parent="Disp"><item name="android:textSize">17sp</item><item name="android:letterSpacing">-0.02</item></style>
-    <style name="Mut"><item name="android:textColor">@color/mut</item><item name="android:textSize">13sp</item></style>
-    <style name="Label">
-        <item name="android:textColor">@color/mut</item>
-        <item name="android:textSize">11sp</item>
-        <item name="android:textStyle">bold</item>
-        <item name="android:letterSpacing">0.08</item>
-        <item name="android:textAllCaps">true</item>
-    </style>
-    <style name="Tag">
-        <item name="android:textSize">11sp</item>
-        <item name="android:textStyle">bold</item>
-        <item name="android:paddingStart">9dp</item>
-        <item name="android:paddingEnd">9dp</item>
-        <item name="android:paddingTop">5dp</item>
-        <item name="android:paddingBottom">5dp</item>
-        <item name="android:background">@drawable/bg_tag</item>
-    </style>
-    <style name="ChipLime">
-        <item name="android:textSize">11sp</item>
-        <item name="android:textStyle">bold</item>
-        <item name="android:textColor">@color/lime</item>
-        <item name="android:paddingStart">11dp</item>
-        <item name="android:paddingEnd">11dp</item>
-        <item name="android:paddingTop">6dp</item>
-        <item name="android:paddingBottom">6dp</item>
-        <item name="android:background">@drawable/bg_chip_outline</item>
-    </style>
-    <style name="NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
-        <item name="android:color">@color/lime</item>
-    </style>
-    <style name="Kniga.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
-        <item name="bottomSheetStyle">@style/Kniga.BottomSheet.Modal</item>
-    </style>
-    <style name="Kniga.BottomSheet.Modal" parent="Widget.Material3.BottomSheet.Modal">
-        <item name="backgroundTint">@color/bg</item>
     </style>
 </resources>
