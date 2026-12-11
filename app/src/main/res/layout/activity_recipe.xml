@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingBottom="100dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="460dp" android:background="#0F0F11">
+                <ru.kniga.hozyayki.ui.widget.DishImageView android:id="@+id/hero"
+                    android:layout_width="match_parent" android:layout_height="match_parent" />
+                <View android:layout_width="match_parent" android:layout_height="260dp"
+                    android:layout_gravity="bottom" android:background="@drawable/scrim_bottom" />
+                <LinearLayout android:id="@+id/heroText" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_gravity="bottom" android:orientation="vertical" android:padding="20dp">
+                    <TextView android:id="@+id/kicker" style="@style/Label" android:textColor="@color/lime"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:id="@+id/minutes" style="@style/Disp" android:textSize="120sp" android:textColor="#FFFFFF"
+                        android:letterSpacing="-0.06" android:layout_marginTop="8dp"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView style="@style/Label" android:textColor="@color/lime" android:text="минут"
+                        android:layout_marginTop="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:id="@+id/title" style="@style/Disp" android:textSize="28sp" android:textColor="#FFFFFF"
+                        android:layout_marginTop="14dp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </FrameLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="20dp">
+                <TextView android:id="@+id/desc" style="@style/Mut" android:textSize="15sp"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16dp" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:background="@drawable/bg_input" android:gravity="center_vertical"
+                    android:orientation="horizontal" android:padding="8dp" android:paddingStart="18dp">
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                        android:text="Порции" android:textStyle="bold" />
+                    <TextView android:id="@+id/minus" android:layout_width="44dp" android:layout_height="44dp"
+                        android:background="@drawable/bg_seg_on" android:backgroundTint="@color/card2"
+                        android:gravity="center" android:text="−" android:textSize="20sp" />
+                    <TextView android:id="@+id/servings" style="@style/Disp" android:textSize="18sp"
+                        android:layout_width="64dp" android:layout_height="wrap_content" android:gravity="center" />
+                    <TextView android:id="@+id/plus" android:layout_width="44dp" android:layout_height="44dp"
+                        android:background="@drawable/bg_seg_on" android:backgroundTint="@color/card2"
+                        android:gravity="center" android:text="+" android:textSize="20sp" />
+                </LinearLayout>
+                <TextView style="@style/H3" android:text="Продукты" android:layout_marginTop="28dp" android:layout_marginBottom="6dp"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <LinearLayout android:id="@+id/ings" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:divider="@drawable/divider" android:showDividers="middle" />
+                <TextView style="@style/H3" android:text="Шаги" android:layout_marginTop="28dp" android:layout_marginBottom="4dp"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <LinearLayout android:id="@+id/steps" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:divider="@drawable/divider" android:showDividers="middle" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <ImageView android:id="@+id/back" android:layout_width="44dp" android:layout_height="44dp"
+        android:layout_margin="16dp" android:background="@drawable/bg_glass" android:padding="11dp"
+        android:src="@drawable/ic_down" app:tint="#FFFFFF" android:contentDescription="Назад" />
+    <ImageView android:id="@+id/fav" android:layout_width="44dp" android:layout_height="44dp"
+        android:layout_gravity="end" android:layout_margin="16dp" android:background="@drawable/bg_glass"
+        android:padding="11dp" android:contentDescription="В избранное" />
+
+    <LinearLayout android:id="@+id/bar" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="bottom" android:orientation="horizontal" android:padding="16dp">
+        <ImageView android:id="@+id/toMenu" android:layout_width="62dp" android:layout_height="62dp"
+            android:background="@drawable/bg_card_big" android:padding="19dp" android:src="@drawable/ic_calendar"
+            app:tint="@color/ink" android:contentDescription="На ужин сегодня" />
+        <ImageView android:id="@+id/toShop" android:layout_width="62dp" android:layout_height="62dp"
+            android:layout_marginStart="8dp" android:background="@drawable/bg_card_big" android:padding="19dp"
+            android:src="@drawable/ic_bag" app:tint="@color/ink" android:contentDescription="В покупки" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/cook" style="@style/Widget.Kniga.Button"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="62dp" android:layout_marginStart="8dp"
+            android:text="Готовить" app:icon="@drawable/ic_play" app:iconTint="@color/on_lime" app:iconGravity="textStart" />
+    </LinearLayout>
+</FrameLayout>

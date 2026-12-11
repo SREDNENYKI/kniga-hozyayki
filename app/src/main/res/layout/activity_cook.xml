@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B0B0C">
+
+    <ru.kniga.hozyayki.ui.widget.DishImageView android:id="@+id/img"
+        android:layout_width="match_parent" android:layout_height="match_parent" />
+    <View android:layout_width="match_parent" android:layout_height="520dp"
+        android:layout_gravity="bottom" android:background="@drawable/scrim_bottom" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical" android:padding="16dp">
+        <LinearLayout android:id="@+id/bars" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="4dp" android:orientation="horizontal" />
+        <ImageView android:id="@+id/close" android:layout_width="44dp" android:layout_height="44dp"
+            android:layout_marginStart="14dp" android:background="@drawable/bg_glass" android:padding="11dp"
+            android:src="@drawable/ic_close" app:tint="#FFFFFF" android:contentDescription="Закрыть" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/content" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="bottom" android:layout_marginBottom="100dp" android:orientation="vertical"
+        android:paddingStart="20dp" android:paddingEnd="20dp">
+        <TextView android:id="@+id/big" style="@style/Disp"
+            android:layout_width="match_parent" android:layout_height="130dp"
+            android:maxLines="1" android:textColor="@color/lime" android:letterSpacing="-0.06"
+            android:autoSizeTextType="uniform" android:autoSizeMinTextSize="40sp" android:autoSizeMaxTextSize="132sp" />
+        <TextView android:id="@+id/title" style="@style/Disp" android:textSize="26sp" android:textColor="#F4F4F2"
+            android:layout_marginTop="12dp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/text" android:textSize="15sp" android:textColor="#C9C9CD"
+            android:layout_marginTop="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="bottom" android:orientation="horizontal" android:padding="20dp">
+        <com.google.android.material.button.MaterialButton android:id="@+id/left" style="@style/Widget.Kniga.Button"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="60dp"
+            app:backgroundTint="#F4F4F2" android:textColor="#0B0B0C" app:cornerRadius="30dp" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/right"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="60dp" android:layout_marginStart="10dp"
+            android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="16sp" app:cornerRadius="30dp"
+            app:strokeColor="#59FFFFFF" android:insetTop="0dp" android:insetBottom="0dp" />
+    </LinearLayout>
+</FrameLayout>
